@@ -1,0 +1,11 @@
+{
+    "name": "Highlight Keeper",
+    "version": "1.0.0",
+    "description": "Highlights the text from your browser to save them in the Highlight Keeper",
+    "manifest_version": 3,
+    "author": "Vishal Pawar",
+    "action": {
+        "default_popup": "index.html",
+        "default_title": "Highlight Keeper"
+    }
+}
